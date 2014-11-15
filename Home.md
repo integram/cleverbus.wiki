@@ -8,6 +8,7 @@ Integrační projekty často řeší velice podobné problémy (ať už technolo
 
 # Přehled funkcionality
 CleverBus pomáhá v těchto oblastech implementace integračních projektů:
+![](https://github.com/integram/cleverbus/wiki/images/cbus1.png)
 
 ## Zpracování asynchronních zpráv
 Zpracování asynchronních zpráv je specifické tím, že pokud odesílajícímu systému potvrdíme přijetí této zpravy, pak se zaručujeme o její zpracování. Samotné zpracování může skončit úspěchem nebo úspěchem až při několikátém pokusu a nebo i neúspěchem. Výsledek zpracování je potřeba sdělit volajícímu systému.
