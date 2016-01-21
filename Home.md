@@ -1,8 +1,24 @@
 # CleverBus
 
-**ESB made by developers for developers**
+ESB made by developers for developers
 
+## Quick Reference
+
+-   [User guide](User-guide) with [Getting started](Getting-started) and [How to](How-to) chapters
+-   [Architecture](CleverBus/Architecture) with [asynchronous processing model](Asynchronous-messages) and CleverBus [components](CleverBus-components)
+-   [Development](Development)
+-   [Running CleverBus](Running-CleverBus) with [monitoring](Monitoring) information
+-   [CleverBus extensions](CleverBus-extensions)
+-   [Release notes](Release-notes)
 Have you already noticed that **most of integration projects consists of 80% from routine and only 20% are really new topics**? Do you really want to spend so much effort on things which have already been solved before ? We don't.
+
+## Our Partners
+
+[Cleverlance Enterprise Solutions a.s.](http://www.cleverlance.com/en/products-and-services/Pages/Integration.aspx)
+- We would like to say BIG thank you to guys from Cleverlance to let the CleverBus live in community world.
+- Want to join the Cleverlance? If yes see opened [oportunities](http://www.cleverlance.com/en/career)
+
+## Introduction
 
 In CleverBus world most of the operational infrastructure is ready out of the box. Also typical coding scenarios can be generated and only adjusted if you need to. And when you code someting, there is a big chance that somebody already did the same before.  We offer you to profit from the wide community, not to code, just install. Also repeating business scenarios can be downloaded from the catalogue and just plugged in into  your project.
 
@@ -17,27 +33,19 @@ With CleverBus you have the whole source code in your hands, to the gunnels, and
 **We believe CleverBus is useful and effective integration framework, see [WHY](CleverBus/User-guide/Why-CleverBus)?**
 
 ## Project artefacts
+|||
+|----------|-----------------------------------------------|
+|**Issues**|<https://github.com/integram/cleverbus/issues>|
+|**GitHub**| <https://github.com/integram/cleverbus>|
+|**Current Stable Version**| [1.1](https://github.com/integram/cleverbus/releases) ([JavaDoc](http://integram.github.io/cleverbus/javadocs/cleverbus-1.1/index.html))|
+|**Current Development Version**| 2.0.0-SNAPSHOT|
+|**Build Server**| <https://travis-ci.org/integram/cleverbus>|
+|**Forum**|<https://groups.google.com/d/forum/cleverbus>||
 
-**Issues:** <https://github.com/integram/cleverbus/issues>
 
-**GitHub:** <https://github.com/integram/cleverbus>
 
-**Current stable version**: [1.1](https://github.com/integram/cleverbus/releases) ([JavaDoc](http://integram.github.io/cleverbus/javadocs/cleverbus-1.1/index.html))
 
-**Current development version**: 2.2.0-SNAPSHOT
 
-**Build server**: <https://travis-ci.org/integram/cleverbus>
-
-**Forum:** <https://groups.google.com/d/forum/cleverbus>
-
-## Main content
-
--   [User guide](User-guide) with [Getting started](Getting-started) and [How to](How-to) chapters
--   [Architecture](Architecture) with [asynchronous processing model](Asynchronous-messages) and CleverBus [components](CleverBus-components)
--   [Development](Development)
--   [Running CleverBus](Running-CleverBus) with [monitoring](Monitoring) information
--   [CleverBus extensions](CleverBus-extensions)
--   [Release notes](Release-notes)
 
 
 
