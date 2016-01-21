@@ -16,16 +16,16 @@ You can view all the running Camel applications in the current JVM. You can amon
 -   Profile the running routes with real time runtime statics; detailed specified per processor
 -   Browsing and sending messages to Camel endpoint
 
-![ ](../../../attachments/524343/917519.png)
+![ ](attachments/524343/917519.png)
 
-![ ](../../../attachments/524343/917518.png)
+![ ](attachments/524343/917518.png)
 
 You can also configure JMX properties, for example for Throttling Configuration:
 
-![ ](../../../attachments/524343/917522.png)
+![ ](attachments/524343/917522.png)
 
 **Hawtio** web console communicates with application by a [jolokia agent](http://jolokia.org/). Jolokia is a JMX-HTTP bridge giving an alternative to JSR-160 connectors. It is an agent based approach with support for many platforms. In addition to basic JMX operations it enhances JMX remoting with unique features like bulk requests and fine grained security policies. There are many ways to use console such as using executable jar, deployable WAR and others. For details see [official site](http://hawt.io/getstarted/index.html).
 
 The jolokia agent as servlets is listening on **/monitoring/jolokia/\*** context and by default with *monUser/monPassword* credentials. For remote connection it's necessary to configure hawtio console such as below:
 
-![ ](../../../attachments/524343/917521.png)
+![ ](attachments/524343/917521.png)
