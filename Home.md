@@ -32,8 +32,8 @@ With CleverBus you have the whole source code in your hands, to the gunnels, and
 
 ## Main content
 
--   [User guide](CleverBus/User-guide) with [Getting started](Getting-started) and [How to](How-to) chapters
--   [Architecture](CleverBus/Architecture) with [asynchronous processing model](Asynchronous-messages) and CleverBus [components](CleverBus-components)
+-   [User guide](User-guide) with [Getting started](Getting-started) and [How to](How-to) chapters
+-   [Architecture](Architecture) with [asynchronous processing model](Asynchronous-messages) and CleverBus [components](CleverBus-components)
 -   [Development](Development)
 -   [Running CleverBus](Running-CleverBus) with [monitoring](Monitoring) information
 -   [CleverBus extensions](CleverBus-extensions)
