@@ -1,4 +1,4 @@
-[CleverBus](wiki-home) ![ ](attachments/icons/contenttypes/home_page_16.png)
+[CleverBus](Home) ![ ](attachments/icons/contenttypes/home_page_16.png)
 -   [User guide](User-guide)
 -   [Architecture](Architecture)
 -   [Development](Development)
