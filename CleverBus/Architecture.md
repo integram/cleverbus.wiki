@@ -1,6 +1,6 @@
 # Architecture
 
-![ ](../attachments/524295/1835009.png)
+![ ](attachments/524295/1835009.png)
 
 ## Main third party components
 
