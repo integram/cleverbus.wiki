@@ -2,9 +2,9 @@
 
 ## What constitutes CleverBus
 
-Following diagram descibes main technologies you came across when you start to develop with CleverBus. See [Architecture](../Architecture) section for more information.
+Following diagram descibes main technologies you came across when you start to develop with CleverBus. See [Architecture](Architecture) section for more information.
 
-![ ](../../attachments/524313/917536.png)
+![ ](attachments/524313/917536.png)
 
 ## What a developer needs to know
 
