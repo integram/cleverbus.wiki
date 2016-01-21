@@ -1,6 +1,6 @@
 # CleverBus
 
-ESB made by developers for developers
+**ESB made by developers for developers**
 
 Have you already noticed that **most of integration projects consists of 80% from routine and only 20% are really new topics**? Do you really want to spend so much effort on things which have already been solved before ? We don't.
 
