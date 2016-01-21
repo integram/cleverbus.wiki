@@ -4,7 +4,7 @@
 
 Information about running CleverBus.
 
--   [H2 database](Running-CleverBus/H2-database)
--   [Maintenance](Running-CleverBus/Maintenance)
--   [Monitoring](Running-CleverBus/Monitoring)
--   [Reference installations](Running-CleverBus/Reference-installations)
+-   [H2 database](H2-database)
+-   [Maintenance](Maintenance)
+-   [Monitoring](Monitoring)
+-   [Reference installations](Reference-installations)
