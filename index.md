@@ -1,7 +1,7 @@
 ## Available Pages:
 
 -   [CleverBus](Home) ![ ](attachments/icons/contenttypes/home_page_16.png)
-    -   [User guide](CleverBus/User-guide)
+    -   [User guide](User-guide)
         -   [Why CleverBus?](Why-CleverBus)
             -   [Competitors](Competitors)
         -   [Getting started](Getting-started)
@@ -34,7 +34,7 @@
         -   [Web Services](Web-Services)
             -   [HTTP Message Sender](HTTP-Message-Sender)
         -   [Camel events](Camel-events)
-    -   [Development](CleverBus/Development)
+    -   [Development](Development)
         -   [Development tips](Development-tips)
         -   [Best practices](Best-practices)
         -   [Contribution](Contribution)
