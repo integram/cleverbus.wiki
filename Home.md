@@ -1,6 +1,6 @@
 # CleverBus
 
-**MOTO**: ESB made by developers for developers
+>**MOTTO**: ESB made by developers for developers
 
 
 ## Quick Reference
