@@ -4,7 +4,7 @@
 
 This page contains list of steps and tips for implementation of new routes.
 
-Look at [How to start new project?](-start-new-project) for starting new project ...
+Look at [How to start new project?](How-to-start-new-project) for starting new project ...
 
 Look at [Development tips](Development-tips) and [Best practices](Best-practices).
 
